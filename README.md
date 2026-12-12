@@ -98,7 +98,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUYCG&theme=tokyo-night&hide_border=true"/>
+<img src="https://gitshine.com/graph?username=YOUYCG&amp;theme=tokyo-night&amp;hide_border=true" alt="YOUYCG GitHub contribution graph (last 31 days)" />
 
 </p>
 
