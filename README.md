@@ -1,250 +1,51 @@
-<div align="center">
+<img src="./assets/nightfall.svg" width="100%" alt="YOUYCG · Full Stack / AI · 夜色里的湖边小屋">
 
-<img src="https://file.ycgyou.com/file/1783702207080_banner.png" width="100%">
+# 你好，我是 YOUYCG
 
-# 👋 Hi, I'm YOUYCG
+我做 Web 应用，也用 Python 研究数据。这里能找到我写的多模型聊天界面、播放器、天气小程序，还有一个用机器学习预测钢材疲劳强度的实验。
 
-### Full Stack Developer · AI Engineer · Deep Learning
+[全部仓库](https://github.com/YOUYCG?tab=repositories)　·　[博客源码与文章](https://github.com/YOUYCG/YOUYCG.github.io)　·　[Telegram](https://t.me/youycg)　·　[X](https://x.com/coolycg)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI+Applications;Java+%7C+Spring+Boot;Vue+%7C+React+%7C+TypeScript;LLM+%7C+RAG+%7C+AI+Agent"/>
+## 精选项目
 
-<p>
+### AI 与数据
 
-<img src="https://komarev.com/ghpvc/?username=YOUYCG&style=for-the-badge"/>
+**[YOUAI](https://github.com/YOUYCG/YOUAI) · AI 对话**　`React · TypeScript`  
+把不同模型的对话放在同一个窗口，支持流式回复、图片输入、历史搜索和导出。
 
-<img src="https://img.shields.io/github/followers/YOUYCG?style=for-the-badge"/>
+**[Steel_RUL](https://github.com/YOUYCG/Steel_RUL) · 钢材疲劳强度预测**　`Python · scikit-learn`  
+用钢材成分与热处理数据，比较随机森林和神经网络对千万次循环疲劳强度的预测。
 
-</p>
+### 影音应用
 
-</div>
+**[YouTV](https://github.com/YOUYCG/YouTV) · 视频聚合**　`TypeScript · Node.js`  
+在一个播放器里搜索影片、切换片源，接着上次的进度继续看。
 
----
-## ⚡ Quick Access
+**[YouycgTv](https://github.com/YOUYCG/YouycgTv) · 直播播放**　`React · TypeScript`  
+导入 M3U 播放列表，按频道分组浏览，随时切换直播源。
 
-<p align="center">
+### 日常工具
 
-<a href="https://github.com/YOUYCG?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github"/>
-</a>
+**[YCG-Weather](https://github.com/YOUYCG/YCG-Weather) · 天气小程序**　`微信小程序 · JavaScript`  
+用微信查当前天气和逐小时预报，出门前看看接下来几小时的变化。
 
-<a href="https://ycgyou.com">
-<img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+**[eat](https://github.com/YOUYCG/eat) · 吃啥好呢**　`Vue 3 · Express`  
+从口味、烹饪时间和难度出发筛选食谱，收藏喜欢的菜，分享做法。
 
-<a href="https://github.com/YOUYCG/YOUAI">
-<img src="https://img.shields.io/badge/YOUAI-7C3AED?style=for-the-badge"/>
-</a>
+另外，我也维护 [MoonTVPlus 的个人分支](https://github.com/YOUYCG/MoonTVPlus)。[YOUTVPlus 站点](https://mtv.ycgyou.com) 部署自这个分支。
 
-<a href="https://github.com/YOUYCG/YouTV">
-<img src="https://img.shields.io/badge/YouTV-DC2626?style=for-the-badge"/>
-</a>
+## 开发记录
 
-<a href="https://github.com/YOUYCG/YouycgTv">
-<img src="https://img.shields.io/badge/IPTV_Player-0EA5E9?style=for-the-badge"/>
-</a>
+<details>
+<summary>贡献日历与常用技术</summary>
 
-</p>
-## 🚀 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUYCG/YOUYCG/output/github-contribution-grid-snake-dark.svg">
+  <img alt="YOUYCG 的 GitHub 贡献日历" width="100%" src="https://raw.githubusercontent.com/YOUYCG/YOUYCG/output/github-contribution-grid-snake.svg">
+</picture>
 
-- 🤖 Building AI-powered applications
-- 💻 Full Stack Developer (Java · Spring Boot · Vue · React)
-- 🧠 Exploring LLMs, AI Agents and Deep Learning
-- 🌱 Open Source Enthusiast
+- 前端开发用 React、Vue 和 TypeScript。
+- 后端项目用 Node.js 或 Java 与 Spring Boot，数据存储用 MySQL、PostgreSQL、MongoDB 和 Redis。
+- 数据分析与建模用 Python、TensorFlow 和 PyTorch。
 
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,tensorflow,pytorch,vue,react,ts,js,nodejs,nestjs,mysql,postgres,mongodb,redis,docker,kubernetes,linux,git,github,vscode&perline=7"/>
-
-</p>
-
-<p align="center">
-
-<code>LLM</code>
-<code>RAG</code>
-<code>AI Agent</code>
-<code>MCP</code>
-<code>LangChain</code>
-
-</p>
-
----
-
-## 📊 GitHub Profile
-
-<table>
-<tr>
-<td width="50%">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUYCG&theme=tokyonight" />
-
-</td>
-<td width="50%">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUYCG&theme=tokyonight" />
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=YOUYCG&theme=dark&hide_border=true" />
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUYCG&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-## 🚀 Featured Projects
-
-<table>
-<tr>
-
-<td width="33%" align="center">
-
-### 🤖 YOUAI
-
-AI Chat Platform
-
-`React` `TypeScript`
-
-<a href="https://github.com/YOUYCG/YOUAI">
-<img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://ai.ycgyou.com">
-<img src="https://img.shields.io/badge/Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="33%" align="center">
-
-### 📺 YouTV
-
-Streaming Platform
-
-`React` `TypeScript`
-
-<a href="https://github.com/YOUYCG/YouTV">
-<img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://mtv.ycgyou.com">
-<img src="https://img.shields.io/badge/Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="33%" align="center">
-
-### 📡 YouycgTv
-
-IPTV Player
-
-`TypeScript`
-
-<a href="https://github.com/YOUYCG/YouycgTv">
-<img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://iptv.ycgyou.com">
-<img src="https://img.shields.io/badge/Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-### 🌤 YCG Weather
-
-Mini Program
-
-`JavaScript`
-
-<a href="https://github.com/YOUYCG/YCG-Weather">
-<img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-
-<td align="center">
-
-### 🍔 Eat
-
-Food Platform
-
-`Vue3` `Express`
-
-<a href="https://github.com/YOUYCG/eat">
-<img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-
-<td align="center">
-
-### 🖼 grok-registrar
-
-grok auto register
-
-`Python`
-
-<a href="https://github.com/YOUYCG/grok-registrar">
-<img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-
-</tr>
-
-</table>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUYCG/YOUYCG/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-## 🌐 Connect
-
-<p align="center">
-
-<a href="https://ycgyou.com">
-<img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://t.me/youycg">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://x.com/coolycg">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-**Code · Build · Learn · Share**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2563EB,100:06B6D4"/>
-
-</div>
+</details>
